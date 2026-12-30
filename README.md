@@ -1,14 +1,22 @@
 # Hadi Kianirad
 
-**Python Backend & Automation Engineer** · Istanbul, Türkiye (GMT+3)
+**Python & Automation Engineer | Founder of AutoPub | Author**  
+Istanbul, Türkiye · English, Turkish and Persian
 
-I build backend APIs, Telegram bots and automation tools for real business workflows: integrations with third-party APIs, multilingual user experiences, and running and maintaining applications in production.
+I build Python services and Telegram bots for small teams. My favorite part is figuring out what happens when an API goes down, a payment arrives twice, or a bot needs a human to answer a question.
+
+[Portfolio](https://www.kianirad.website/) · [LinkedIn](https://www.linkedin.com/in/hadi-kianirad-9a6434246/) · [Amazon author page](https://www.amazon.com/Hadi-Kianirad/e/B0HVVK9KDX)
 
 **Focus:** Python · FastAPI · asyncio · Telegram Bots (aiogram) · API integrations · LLM automation
 
 Open to **remote Python backend and automation roles**.
 
 ---
+
+## Two projects to explore
+
+- **[AutoPub](https://www.kianirad.website/autopub.html)** turns a message in Telegram into a short video. I built a review step so the person publishing it can change the script and approve the final cut. The case study includes a 28-second walkthrough and results from my own science channel.
+- **[When should a support bot hand off to a person?](https://www.kianirad.website/support-bot.html)** I published the question my sample bot got wrong, alongside the other results from its offline test.
 
 ## Public code
 
@@ -37,6 +45,10 @@ Open to **remote Python backend and automation roles**.
 ## Tech
 
 **Backend:** Python, FastAPI, asyncio, SQLAlchemy, Django, aiogram · **Data:** PostgreSQL, SQLite · **AI:** LLM APIs, prompt pipelines, AI code evaluation · **Ops:** Linux, Nginx, systemd/Supervisor, GitHub Actions, Cloudflare, GCP, DigitalOcean
+
+## Away from the keyboard
+
+I run marathons and write fiction. In [*Twenty Past Four*](https://www.amazon.com/dp/B0HTKH4J8R), an artist and an AI start a conversation about an empty chair.
 
 ## Contact
 
