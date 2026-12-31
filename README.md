@@ -5,7 +5,7 @@ Istanbul, Türkiye · English, Turkish and Persian
 
 I build Python services and Telegram bots for small teams. My favorite part is figuring out what happens when an API goes down, a payment arrives twice, or a bot needs a human to answer a question.
 
-[Portfolio](https://www.kianirad.website/) · [LinkedIn](https://www.linkedin.com/in/hadi-kianirad-9a6434246/) · [Amazon author page](https://www.amazon.com/Hadi-Kianirad/e/B0HVVK9KDX)
+[Portfolio](https://www.kianirad.website/) · [LinkedIn](https://www.linkedin.com/in/hadi-kianirad-9a6434246/) · [Amazon author page](https://www.amazon.com/author/hadikianirad)
 
 **Focus:** Python · FastAPI · asyncio · Telegram Bots (aiogram) · API integrations · LLM automation
 
